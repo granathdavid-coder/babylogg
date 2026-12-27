@@ -1,1 +1,1 @@
-{"name":"Babylogg","short_name":"Babylogg","lang":"sv","start_url":"./","display":"standalone","background_color":"#f8f6fc","theme_color":"#7463c8","icons":[{"src":"icon.svg","sizes":"any","type":"image/svg+xml"}]}
+{"name":"Babylogg","short_name":"Babylogg","lang":"sv","start_url":"./","scope":"./","display":"standalone","background_color":"#f8f6fc","theme_color":"#7463c8","icons":[{"src":"icon.svg","sizes":"any","type":"image/svg+xml"}]}
