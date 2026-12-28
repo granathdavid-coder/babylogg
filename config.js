@@ -1,5 +1,3 @@
-// Klistra in Firebase Web App-konfigurationen från Firebase Console här.
-// Dessa värden är offentliga appidentifierare, INTE lösenord.
 window.BABYLOGG_CONFIG = {
   apiKey: "AIzaSyAz2gUYQDg1eyMojIhLAY56Jb704CGvPPs",
   authDomain: "babylogg-f0c36.firebaseapp.com",
