@@ -1,4 +1,3 @@
-// Samma Firebase-projekt som version 5.
 window.BABYLOGG_CONFIG = {
   apiKey: "AIzaSyAz2gUYQDg1eyMojIhLAY56Jb704CGvPPs",
   authDomain: "babylogg-f0c36.firebaseapp.com",
